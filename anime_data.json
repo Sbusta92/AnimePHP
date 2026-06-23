@@ -1,0 +1,262 @@
+{
+    "0": {
+        "id": "691d22221ce9d3.50327121",
+        "titulo": "Steins Gate",
+        "estado": "terminado",
+        "notas": "",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "episodios_totales": 24
+    },
+    "6": {
+        "id": "69332a2831bd95.64982116",
+        "titulo": "attack of titans",
+        "estado": "viendo",
+        "notas": "",
+        "episodio_actual": 0,
+        "episodios_totales": 25,
+        "fecha_inicio": "2025-12-05",
+        "fecha_fin": null,
+        "episodios_vistos_lista": [],
+        "episodios_anilist": [
+            {
+                "title": "Episode 1 - To You, 2,000 Years in the Future -The Fall of Zhiganshina (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/b199406edeebc19a7f4e4412d6e1dfcc1365964779_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GG1U2M0V9\/to-you-2000-years-in-the-future-the-fall-of-zhiganshina-1"
+            },
+            {
+                "title": "Episode 2 - That Day - The Fall of Zhiganshina (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/b9fbee83c6c9a6353383a36b81d861211365965650_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G0DUN34X7\/that-day-the-fall-of-zhiganshina-2"
+            },
+            {
+                "title": "Episode 3 - A Dim Light in the Darkness of Despair - Humanity Rises Again (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/c7b6627f8880562f34268096f9c55c051366564160_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G7PU450DJ\/a-dim-light-in-the-darkness-of-despair-humanity-rises-again-1"
+            },
+            {
+                "title": "Episode 4 - Night of the Graduation Ceremony - Humanity Rises Again (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/941f10ee007bd7a2704d00dfb460c8fa1367145015_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GX9UQD94W\/night-of-the-graduation-ceremony-humanity-rises-again-2"
+            },
+            {
+                "title": "Episode 5 - First Battle - Battle of Trost (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/cc56e86eb68f3afde55d62e008fddb441367805554_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G14U4324Q\/first-battle-battle-of-trost-1"
+            },
+            {
+                "title": "Episode 6 - The World the Girl Saw - Battle for Trost (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/0b9d827f813bd0f5b934721b7cce37d31368457914_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GJWU2M827\/the-world-the-girl-saw-battle-for-trost-2"
+            },
+            {
+                "title": "Episode 7 - The Small Blade - The Battle for Trost (3)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/adea712fbf73a3096ace5c4bcfb94ab71368954327_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GMKUXZWXE\/the-small-blade-the-battle-for-trost-3"
+            },
+            {
+                "title": "Episode 8 - Hearing the Heartbeat - The Battle for Trost (4)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/35c4c2b8bb74d8ee888aeff5a90e911c1369526858_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G31UXPQXJ\/hearing-the-heartbeat-the-battle-for-trost-4"
+            },
+            {
+                "title": "Episode 9 - Where the Left Arm Went  - The Battle for Trost (5)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/dbe188f8378a1fbeb6bd75dca5f4833d1370123553_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GPWUKQEK3\/where-the-left-arm-went-the-battle-for-trost-5"
+            },
+            {
+                "title": "Episode 10 - Response - The Battle for Trost (6)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/d817405dd8bb881c6cbea6bfaff591c21370729401_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G8WUNDEND\/response-the-battle-for-trost-6"
+            },
+            {
+                "title": "Episode 11 - Icon - The Battle for Trost (7)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/d178c066f3340c55c1f77f777f9082fd1371318103_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GQJUGD7G7\/icon-the-battle-for-trost-7"
+            },
+            {
+                "title": "Episode 12 - Wound - The Battle for Trost (8)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/6401b828d7db85669e185d115fa102a41371935223_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G50UZ2WZ7\/wound-the-battle-for-trost-8"
+            },
+            {
+                "title": "Episode 13 - Primal Desires - The Battle for Trost (9)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/69349336c3ef4817e40d7f4b99bee4e51372540942_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GG1U2M029\/primal-desires-the-battle-for-trost-9"
+            },
+            {
+                "title": "Episode 14 - Still Can't See - Night Before the Counteroffensive (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/94536ae32c4df9f96d8d8194c674c45d1373752009_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GEVUZPKZE\/still-cant-see-night-before-the-counteroffensive-1"
+            },
+            {
+                "title": "Episode 15 - Special Ops Squad - Night Before the Counteroffensive (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/745d6f6f240ffc99cc08f4f4d52f6e0b1374356790_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G9DUEX7E5\/special-ops-squad-night-before-the-counteroffensive-2"
+            },
+            {
+                "title": "Episode 16 - What Should Be Done - Night Before the Counteroffensive (3)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/91e17edd483923b330428ac5de39796d1374964414_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G4VUQ3ZQ5\/what-should-be-done-night-before-the-counteroffensive-3"
+            },
+            {
+                "title": "Episode 17 - Female Titan - 57th Expedition Beyond the Walls (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/af666f0f1d7dac4aea8fd7b548419e001375570078_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GN7UDZGNJ\/female-titan-57th-expedition-beyond-the-walls-1"
+            },
+            {
+                "title": "Episode 18 - Forest of Giant Trees - 57th Expedition Beyond the Walls (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/96361bbd829a6ba6aa8d7e803b18ef3e1376169742_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GMKUXZWEE\/forest-of-giant-trees-57th-expedition-beyond-the-walls-2"
+            },
+            {
+                "title": "Episode 19 - Bite - 57th Expedition Beyond the Walls (3)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/fbb4f7f661b9fe2e169bde507c96df441376778966_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G31UXPQVJ\/bite-57th-expedition-beyond-the-walls-3"
+            },
+            {
+                "title": "Episode 20 - Erwin Smith - 57th Expedition Beyond the Walls (4)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/d6f7322acdd63ccc27387feea0fd8a661377384263_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G2XU02JNZ\/erwin-smith-57th-expedition-beyond-the-walls-4"
+            },
+            {
+                "title": "Episode 21 - Crushing Blow - 57th Expedition Beyond the Walls (5)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/554197194719955e2f746fc300540f321377988494_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GZ7UV7JDP\/crushing-blow-57th-expedition-beyond-the-walls-5"
+            },
+            {
+                "title": "Episode 22 - The Defeated - 57th Expedition Beyond the Walls (6)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/350c8f1fddd535e04cfb4b29b4e3ab751378592642_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GQJUGD7M7\/the-defeated-57th-expedition-beyond-the-walls-6"
+            },
+            {
+                "title": "Episode 23 - Smile - Raid on Stohess District (1)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/5c2122871212f063628d60a0280568bf1379190681_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GWDU89G7W\/smile-raid-on-stohess-district-1"
+            },
+            {
+                "title": "Episode 24 - Mercy - Raid on Stohess District (2)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/83697a20a24c8d623cba002043e8e5241379794821_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G0DUN34M7\/mercy-raid-on-stohess-district-2"
+            },
+            {
+                "title": "Episode 25 - The Wall - Raid on Stohess District (3)",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/09379010a52b6c46c3e8fd0939974a071380395420_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G7PU4503J\/the-wall-raid-on-stohess-district-3"
+            }
+        ]
+    },
+    "7": {
+        "id": "69332b3b8c1d21.26835136",
+        "titulo": "blue lock",
+        "estado": "viendo",
+        "notas": "",
+        "episodio_actual": 3,
+        "episodios_totales": 24,
+        "fecha_inicio": "2025-12-05",
+        "fecha_fin": null
+    },
+    "8": {
+        "id": "69332b8667d949.61868737",
+        "titulo": "tokyo ghoul",
+        "estado": "viendo",
+        "notas": "",
+        "episodio_actual": 2,
+        "episodios_totales": 12,
+        "fecha_inicio": "2025-12-05",
+        "fecha_fin": null,
+        "episodios_vistos_lista": [
+            10,
+            6
+        ]
+    },
+    "9": {
+        "id": "693aaedd4974e0.98326157",
+        "titulo": "naruto",
+        "estado": "viendo",
+        "notas": "",
+        "episodio_actual": 0,
+        "episodios_totales": 220,
+        "episodios_vistos_lista": [],
+        "fecha_inicio": "2025-12-11",
+        "fecha_fin": null
+    },
+    "10": {
+        "id": "69ae9bded5b748.85062498",
+        "titulo": "solo leveling",
+        "estado": "viendo",
+        "notas": "",
+        "episodio_actual": 0,
+        "episodios_totales": 12,
+        "episodios_vistos_lista": [],
+        "fecha_inicio": "2026-03-09",
+        "fecha_fin": null,
+        "episodios_anilist": [
+            {
+                "title": "Episode 25 - On to the Next Target",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/5f581a5a1659cd92fa40fe530206b7f41743261371_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G0DUMWM3W\/on-to-the-next-target"
+            },
+            {
+                "title": "Episode 24 - Are You the King of Humans",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/58a7fe907f22d3001e3afea92c7cb6a01742658638_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GG1UX5XMW\/are-you-the-king-of-humans"
+            },
+            {
+                "title": "Episode 23 - It's Going to Get Even More Intense",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/498a19937f80f45b460db38226731b2e1742054666_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GWDU7M7N2\/its-going-to-get-even-more-intense"
+            },
+            {
+                "title": "Episode 22 - We Need a Hero",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/d909160a8e78313e1530ed881d57831d1741451245_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G50UMNMJV\/we-need-a-hero"
+            },
+            {
+                "title": "Episode 21 - It was All Worth It",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/8be7a55bbacc671d73a2efa0531dfeba1740846195_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GK9UG2G7M\/it-was-all-worth-it"
+            },
+            {
+                "title": "Episode 20 - Looking Up Was Tiring Me Out",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/29945b927a6c4d2dc4cd23c3360e7d281740244072_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GN7UNKN5V\/looking-up-was-tiring-me-out"
+            },
+            {
+                "title": "Episode 19 - The 10th S-Rank Hunter",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/ad0478978006763a1df8cd8b2cbf4f0d1739620302_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GJWUQ7Q4V\/the-10th-s-rank-hunter"
+            },
+            {
+                "title": "Episode 18 - Don’t Look Down on My Guys",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire4-tmb\/9ab321592ad21bb42b9c746e8057239a1739028697_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G14UVJV8N\/dont-look-down-on-my-guys"
+            },
+            {
+                "title": "Episode 17 - This Is What We're Trained to Do",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/1a46858f76a4b9cb80d60f59e69318b01738421431_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G4VUW0WP9\/this-is-what-were-trained-to-do"
+            },
+            {
+                "title": "Episode 16 - I Need to Stop Faking",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/9b05cfa6ea5183e13a8456fed19083571737811572_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GX9U3M3NG\/i-need-to-stop-faking"
+            },
+            {
+                "title": "Episode 15 - Still a Long Way to Go",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire3-tmb\/707acde43312c043b135a8d8d12f03721737197439_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G9DU9N9W1\/still-a-long-way-to-go"
+            },
+            {
+                "title": "Episode 14 - I Suppose You Aren't Aware",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire2-tmb\/e1a8566071311d4a6720540b0d02a6231736589573_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/G7PU323K0\/i-suppose-you-arent-aware"
+            },
+            {
+                "title": "Episode 13 - You Aren't E-Rank, Are You?",
+                "thumbnail": "https:\/\/img1.ak.crunchyroll.com\/i\/spire1-tmb\/b27889eed12a1c5c1c5765eb0d8f82dc1735998722_full.jpg",
+                "url": "http:\/\/www.crunchyroll.com\/watch\/GEVUW3W5G\/you-arent-e-rank-are-you"
+            }
+        ]
+    }
+}

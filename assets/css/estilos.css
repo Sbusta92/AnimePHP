@@ -1,0 +1,536 @@
+/* RESET SUAVE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0f172a; /* azul oscuro tipo panel anime */
+    color: #e5e7eb;
+    padding: 24px;
+}
+
+.app {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 4px;
+}
+
+.subtitulo {
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+/* ESTADÍSTICAS (CONTADORES) */
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #020617;
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border: 1px solid #1f2937;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.stat-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/* Colores tipo MAL */
+.stat-total {
+    border-left: 4px solid #38bdf8;
+}
+.stat-pendientes {
+    border-left: 4px solid #f97316;
+}
+.stat-viendo {
+    border-left: 4px solid #3b82f6;
+}
+.stat-terminados {
+    border-left: 4px solid #22c55e;
+}
+
+/* PANEL GENERAL */
+.panel {
+    background: #020617;
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    border: 1px solid #1f2937;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.7);
+}
+
+/* FORMULARIO */
+.formulario h2 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.campo {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label {
+    font-size: 0.9rem;
+    color: #e5e7eb;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    background: #020617;
+    border-radius: 8px;
+    border: 1px solid #374151;
+    padding: 8px 10px;
+    color: #e5e7eb;
+    font-size: 0.9rem;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+}
+
+/* BOTONES */
+.btn-principal {
+    margin-top: 6px;
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    border: none;
+    color: white;
+    border-radius: 999px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.6);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.btn-principal:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.8);
+    filter: brightness(1.05);
+}
+
+.btn-accion {
+    background: #111827;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    padding: 6px 12px;
+    color: #e5e7eb;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-accion:hover {
+    background: #1f2937;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.8);
+}
+
+/* Botón papelera */
+.btn-icono {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 4px 6px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-borrar {
+    color: #f97373;
+    transition: transform 0.15s ease, color 0.15s ease, text-shadow 0.15s ease;
+}
+
+.btn-borrar:hover {
+    color: #ef4444;
+    transform: translateY(-1px) scale(1.05);
+    text-shadow: 0 0 8px rgba(248, 113, 113, 0.9);
+}
+
+/* LISTAS */
+.listas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lista-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.lista h2 {
+    font-size: 1rem;
+}
+
+.badge-conteo {
+    background: #111827;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 0.8rem;
+    border: 1px solid #374151;
+    color: #e5e7eb;
+}
+
+.mensaje-vacio {
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+/* TARJETAS DE ANIME (MyAnimeList vibes) */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TARJETAS DE ANIME (MyAnimeList vibes) */
+.anime-card {
+    /* Ahora es un bloque normal, no un flex horizontal */
+    display: block;
+    margin-bottom: 10px;
+    background: #020617;
+    border-radius: 12px;
+    border: 1px solid #1f2937;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.8);
+    animation: fadeInUp 0.25s ease-out;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.anime-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.9);
+}
+
+
+/* Barra lateral de color */
+.anime-barra {
+    width: 4px;
+    flex-shrink: 0;
+}
+
+/* Colores según estado */
+.estado-pendiente .anime-barra {
+    background: #f97316;
+}
+.estado-viendo .anime-barra {
+    background: #3b82f6;
+}
+.estado-terminado .anime-barra {
+    background: #22c55e;
+}
+
+.anime-contenido {
+    padding: 10px 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.anime-contenido h3 {
+    font-size: 0.95rem;
+}
+
+/* Chip de estado tipo MAL */
+.estado-tag {
+    display: inline-block;
+    margin-top: 2px;
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+}
+
+.estado-tag-pendiente {
+    background: rgba(248, 153, 56, 0.1);
+    border-color: rgba(248, 153, 56, 0.5);
+    color: #fed7aa;
+}
+
+.estado-tag-viendo {
+    background: rgba(56, 189, 248, 0.1);
+    border-color: rgba(56, 189, 248, 0.5);
+    color: #bae6fd;
+}
+
+.estado-tag-terminado {
+    background: rgba(34, 197, 94, 0.1);
+    border-color: rgba(34, 197, 94, 0.5);
+    color: #bbf7d0;
+}
+
+.notas {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+/* Acciones (botones dentro de la tarjeta) */
+.acciones {
+    margin-top: 8px;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.form-inline {
+    display: inline-block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .estadisticas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .panel {
+        padding: 12px;
+    }
+}
+
+/* Modal oscuro */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #020617;
+    width: 90%;
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.25s ease-out;
+}
+
+.modal-img {
+    width: 160px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    margin-bottom: 14px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.15s ease;
+}
+
+.modal-close:hover {
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.07);
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+/* ———————————————————————— */
+/* BOTÓN BONITO PARA CERRAR EL PANEL DE DETALLE */
+/* ———————————————————————— */
+
+.detalle-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.15s ease;
+    z-index: 10;
+}
+
+.detalle-close:hover {
+    background: rgba(255,255,255,0.20);
+    transform: scale(1.1);
+}
+
+/* ———————————————————————— */
+/* BOTÓN BONITO PARA CERRAR EL PANEL DE DETALLE */
+/* ———————————————————————— */
+
+.cerrar-detalle {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    border-radius: 50%;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.15s ease;
+
+    z-index: 999;
+}
+
+.cerrar-detalle:hover {
+    background: rgba(255,255,255,0.22);
+    transform: scale(1.1);
+}
+
+/* Contenedor de géneros */
+/* Contenedor de géneros */
+.detalle-generos {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* “Chips” de género */
+.badge-genero {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.6); /* gris azulado */
+    background: rgba(15, 23, 42, 0.8);          /* azul oscuro */
+    font-size: 0.75rem;
+    color: #e5e7eb;
+}
+
+
+/* -------------------------------------- */
+/* ESTILOS VISIBLES PARA EL DESPLEGABLE   */
+/* -------------------------------------- */
+
+.eps-desplegable {
+    margin-top: 12px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.eps-desplegable summary {
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #93c5fd;
+    margin-bottom: 6px;
+}
+
+.lista-episodios {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.episodio-item {
+    background: #1e293b;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    font-size: 0.85rem;
+}
